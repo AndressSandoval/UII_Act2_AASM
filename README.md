@@ -1,16 +1,14 @@
 # myapp
 
-A new Flutter project.
+## Mi prompt
 
-## Getting Started
+Hazme una pantalla en Flutter para una tienda de instrumentos que se vea exactamente así: la parte de arriba tiene que ser una AppBar color turquesa con un menú de hamburguesa de lado izquierdo, el título 'INSTRUMENTOS' acompañado de iconos de notas musicales de el lado derecho. El fondo de toda la página debe ser blanco. Primero pon un buscador redondeado con una lupa y un icono de cuadrícula. Después, añade el título 'MÁS VENDIDOS' con una línea turquesa gruesa debajo como decoración. Por último, crea una cuadrícula de dos columnas con 4 tarjetas; cada tarjeta debe tener un borde negro fino, un icono del instrumento, su nombre, el precio resaltado en azul y el texto 'ver más' al final. Usa un código limpio y organizado en un solo archivo.
 
-This project is a starting point for a Flutter application.
+# imagen de referencia
+![alt text](image.png)
 
-A few resources to get you started if this is your first Flutter project:
+# vista web 
+![alt text](image-1.png)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# vista android
+![alt text](image-2.png)
